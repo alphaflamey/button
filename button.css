@@ -1,0 +1,25 @@
+#point{
+    text-align: centers;
+    display: block;
+    font-size: 100px;
+    font-family: monospace;
+    color:chartreuse;
+}
+#btnpoint{
+    text-align: center;
+    color: aqua;
+    size: 10em;}
+
+
+#point:disabled{
+ cursor:disabled;
+color:orange;
+}
+#btnpoint:active{
+    color: aqua;
+}
+#prestige:disabled{
+    cursor:disabled;
+    color:white;
+    background-color: white;
+}
